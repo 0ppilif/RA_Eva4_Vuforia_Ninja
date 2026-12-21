@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="carta_saludar" size="0.100000 0.150000" />
+    <ImageTarget name="carta_saltar" size="0.100000 0.150000" />
+    <ImageTarget name="carta_correr" size="0.100000 0.150000" />
+    <ImageTarget name="carta_ninja" size="0.100000 0.150000" />
+  </Tracking>
+</QCARConfig>
